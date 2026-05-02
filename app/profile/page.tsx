@@ -3,9 +3,9 @@ import Link from "next/link";
 
 export default function ProfilePage() {
   const user = {
-    name: "John Doe",
-    email: "johndoe@email.com",
-    image: "https://i.pravatar.cc/150?img=3",
+    name: "Md Jubayer Islam",
+    email: "mdjubayerislamjubo60@gmail.com",
+    image: "https://scontent.fdac31-1.fna.fbcdn.net/v/t39.30808-6/646947870_122149833908726362_8750917456077791031_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHVHm9cbkJYLQ2Sp0U9rlnPT4WqcoSTBCVPhapyhJMEJdhTIEQ6WjKPDxWHBJTwRntu0jXmgFdV9zSjpWLTyq8U&_nc_ohc=4JiOh9Wfrq8Q7kNvwG7OkGp&_nc_oc=Adq0xFUB07TTRUUVMvjj4Y331JrD8smJosAHZ0srpcR1NnEdWQVXmsMPCbROGdnPa0Q&_nc_zt=23&_nc_ht=scontent.fdac31-1.fna&_nc_gid=91dTW45pqdiEDxxiGoEJvw&_nc_ss=7b2a8&oh=00_Af6dKdLUCQVUgC9GbNYdni0cDrQ_MU5o733fkAb_Zk0VTQ&oe=69FB6BC2",
   };
 
   return (
